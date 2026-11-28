@@ -2,7 +2,7 @@
     "id": "demandIndicators",
     "name": "Demand Indicators",
     "author": "SirHartley",
-    "version": "1.0.f",
+    "version": "1.0.h",
     "description": "Adds indicators to the cargo areas showing which commodities have excess or shortages. Use LunaLib to edit the mod settings.",
     "gameVersion": "0.98.5a-RC6",
     "jars":["jars/demandindicators.jar"],
